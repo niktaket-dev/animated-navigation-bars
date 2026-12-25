@@ -1,0 +1,145 @@
+@font-face {
+  font-family:DM;
+  src:url(DM-Sans.ttf) format('truetype');
+}
+
+* {
+  box-sizing:border-box;
+}
+
+body {
+  margin:0;
+  background:#191918;
+  color:#faf8f4;
+  display:grid;
+  place-items:center;
+  min-height:100svh;
+  font-family:DM,Arial,sans-serif;
+}
+
+main {
+  width:min(100vw,80svh,810px);
+  position:relative;
+  container-type:inline-size;
+  aspect-ratio:4/5;
+  background:url(background.jpg) center/cover;
+}
+
+article {
+  position:absolute;
+  inset:0 8.7%;
+}
+
+header {
+  position:absolute;
+  top:7.7cqw;
+  width:100%;
+  display:flex;
+  align-items:center;
+  justify-content:space-between;
+  font-size:3.15cqw;
+}
+
+header span {
+  color:#e2dcd4;
+  font-size:2.6cqw;
+}
+
+h1 {
+  position:absolute;
+  top:16.2cqw;
+  left:-.28cqw;
+  white-space:nowrap;
+  font-size:6.852cqw;
+  font-weight:400;
+  margin:0;
+}
+
+section {
+  position:absolute;
+  width:100%;
+  top:31cqw;
+}
+
+section:nth-of-type(2) {
+  top:59.9cqw;
+}
+
+section:nth-of-type(3) {
+  top:88.8cqw;
+}
+
+h2 {
+  font-weight:400;
+  margin:0;
+  display:block;
+  height:7.7cqw;
+  font-size:3.61cqw;
+}
+
+nav {
+  display:flex;
+  position:relative;
+  border-radius:10cqw;
+  padding:1.4cqw;
+  background:#dcd6d227;
+  box-shadow:inset 0 0 0 .18cqw #ffffff66;
+  backdrop-filter:blur(2.3cqw);
+}
+
+button {
+  width:20%;
+  height:10.2cqw;
+  border:none;
+  background:none;
+  position:relative;
+  display:grid;
+  place-items:center;
+  cursor:pointer;
+  border-radius:10cqw;
+  padding:0;
+}
+
+button:hover {
+  background:#ffffff0b;
+}
+
+button:focus-visible {
+  outline:2px solid white;
+  outline-offset:2px;
+}
+
+button svg {
+  width:4.8cqw;
+  overflow:visible;
+}
+
+i {
+  position:absolute;
+  top:1.4cqw;
+  height:10.2cqw;
+  width:10.2cqw;
+  border-radius:10cqw;
+  background:var(--c);
+  box-shadow:0 0 0 .45cqw #ffffff26;
+}
+
+section:nth-of-type(2) i {
+  background:linear-gradient(#ffe3bf88,transparent 90%);
+  clip-path:polygon(25% 0,75% 0,100% 100%,0 100%);
+  box-shadow:none;
+  border-radius:0;
+  width:16cqw;
+  top:0;
+  height:13cqw;
+}
+
+section:nth-of-type(2) i:before {
+  content:'';
+  position:absolute;
+  left:25%;
+  width:50%;
+  height:.65cqw;
+  background:var(--c);
+  border-radius:1cqw;
+}
